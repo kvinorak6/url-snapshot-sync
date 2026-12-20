@@ -1,0 +1,1 @@
+Fetch an HTTP or HTTPS URL to a temporary file, then sync it into a snapshot directory. Use `-q` to suppress status output.
