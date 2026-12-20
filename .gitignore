@@ -1,0 +1,5 @@
+# url-snapshot-sync (kvinorak6) local ignores
+dist/
+*.swo
+.DS_Store
+*.local
