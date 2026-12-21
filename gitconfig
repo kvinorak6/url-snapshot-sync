@@ -1,0 +1,5 @@
+# configured for url-snapshot-sync (kvinorak6)
+[init]
+	defaultBranch = main
+[pull]
+	rebase = true
